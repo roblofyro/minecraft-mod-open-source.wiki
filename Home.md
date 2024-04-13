@@ -1,0 +1,1 @@
+Welcome to the minecraft-mod-open-source wiki if you have mcreator you can edit this mod
